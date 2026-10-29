@@ -1,4 +1,8 @@
 publications:
+  - authors: Alderete, J., Benthall, S., Xu, C., and Xing, J.
+    year: 2026
+    title: Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents
+    venue: Transactions on Machine Learning Research (TMLR)
   - authors: Benthall, S., and Cummings, R.
     year: 2026
     title: Principled Differential Privacy Parameter Tuning with Causal Games
@@ -152,7 +156,7 @@ publications:
       - url: http://conference.scipy.org/proceedings/scipy2015/sebastian_benthall.html
         label: link
   - authors: Benthall, S.
-    year: 2014
+    year: 2015
     title: Designing Networked Publics for Communicative Action
     venue: Jenny Davis &amp; Nathan Jurgenson (eds.) Theorizing the Web 2014 [Special Issue]. Interface 1.1
     links:
@@ -204,6 +208,13 @@ preprints:
     venue: arXiv preprint arXiv:2510.27628
     links:
       - url: https://arxiv.org/abs/2510.27628
+        label: link
+  - authors: Benthall, S., Skar-Gislinge, N., Lujan, A., David, Z., Carroll, C., Liechty, J.
+    year: 2024
+    title: Households and Market Stability
+    venue: SSRN
+    links:
+      - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4751601
         label: link
   - authors: Nissenbaum, H., Benthall, S., Datta, A., Tschantz, M. C., and Mardziel, P.
     year: 2018
