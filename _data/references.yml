@@ -1,7 +1,7 @@
 publications:
   - authors: Alderete, J., Benthall, S., Xu, C., and Xing, J.
     year: 2026
-    title: Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents
+    title: "Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents"
     venue: Transactions on Machine Learning Research (TMLR)
   - authors: Benthall, S., and Cummings, R.
     year: 2026
