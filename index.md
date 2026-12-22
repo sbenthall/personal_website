@@ -7,9 +7,18 @@ layout: home
     <h1>Sebastian Benthall</h1>
     <ul id="affiliations">
       <li>Research Director, <a href="https://www.law.nyu.edu/centers/ili">Information Law Institute</a>, New York University School of Law</li>
-      <li>Research Scientist, International Computer Science Institute</li>
+      <li>Research Scientist, <a href="https://icsi.berkeley.edu/">International Computer Science Institute</a></li>
       <li>External Faculty, New York University <a href="https://publichealth.nyu.edu/research-scholarship/centers-labs-initiatives/agent-based-modeling-lab">Agent Based Modeling Lab</a></li>
       <!--<li>Research Engineer, <a href="https://econ-ark.org/">Econ-Ark</a></li>-->
+    </ul>
+    <!-- The ids belonged to the On the Web and Contact sections; kept for old deep links. -->
+    <ul id="web">
+      <li id="contact">spb413 at nyu dot edu</li>
+      <li><a href="https://scholar.google.com/citations?user=iOgZOWYAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0000-0002-1789-5109">ORCID</a></li>
+      <li><a href="https://github.com/sbenthall">GitHub</a></li>
+      <li><a href="http://digifesto.com">Blog</a></li>
+      <li><a href="https://www.linkedin.com/in/sebastianbenthall/">LinkedIn</a></li>
     </ul>
   </div>
 </header>
@@ -69,11 +78,3 @@ leading.
  <p>2007 - 2011 : Worked in programming, management, and marketing in geospatial civic tech company, OpenGeo.</p>
  <p>2007 : B.A., Brown University, Cognitive Science.</p>
  -->
-
-<h2 id="web"><a href="#web">&sect;</a>On the Web</h2>
-
-<p><a href="https://github.com/sbenthall">github</a> <a href="https://scholar.google.com/citations?user=iOgZOWYAAAAJ&amp;hl=en">google scholar</a> <a href="http://digifesto.com">blog</a> <a href="https://www.linkedin.com/in/sebastianbenthall/">linkedin</a> <!-- <a href="https://medium.com/@sbenthall">medium</a> --></p>
-
-<h2 id="contact"><a href="#contact">&sect;</a>Contact</h2>
-<p>e-mail: spb413 at nyu dot edu</p>
-    

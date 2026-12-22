@@ -195,6 +195,23 @@ li {
   padding-bottom: 0.25em;
 }
 
+/* Contact and profile links, one wrapping row under the affiliations. */
+#web {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1em;
+  list-style: none;
+  padding-left: 0;
+  margin: 0.6em 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+#web li {
+  padding-bottom: 0;
+}
+
 /* Stack once the two columns stop fitting side by side. */
 @media (max-width: 32rem) {
   #masthead {
