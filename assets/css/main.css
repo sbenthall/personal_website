@@ -203,3 +203,76 @@ li {
     gap: 1.1rem;
   }
 }
+
+/* Reference lists: year in a left gutter, then title, authors, venue. */
+.refs {
+  list-style: none;
+  padding-left: 0;
+}
+
+.refs > li {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  padding-bottom: 1.25em;
+  line-height: 1.5;
+}
+
+.ref-title {
+  font-weight: 600;
+}
+
+.ref-year,
+.ref-authors,
+.ref-venue {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.ref-year {
+  font-variant-numeric: tabular-nums;
+  /* Same line box as the title, so the two baselines agree. */
+  line-height: 1.5rem;
+}
+
+.ref-authors strong {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.chip,
+.chip:visited {
+  display: inline-block;
+  margin-left: 0.35em;
+  padding: 0 0.6em;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.chip:hover,
+.chip:focus-visible {
+  border-color: var(--link);
+  color: var(--link);
+}
+
+.back {
+  font-size: 0.92rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Give the gutter back to the text on phones. */
+@media (max-width: 32rem) {
+  .refs > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

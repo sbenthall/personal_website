@@ -3,38 +3,38 @@ Renders a list of references from _data/references.yml.
 
 Usage: {% include reference-list.html refs=site.data.references.publications %}
 
-Each entry supports: authors, year (optional), title, venue, links (optional list
-of url/label pairs). Values may contain inline HTML; they are emitted unescaped,
-so write literal ampersands as &amp;.
+Each entry supports: authors, year (optional), title, venue, detail (optional:
+pages, editors, location, anything that shouldn't be italicised with the venue),
+and links (optional list of url/label pairs). Values may contain inline HTML; they are emitted
+unescaped, so write literal ampersands as &amp;.
 
-The template handles two things so the data file doesn't have to:
-  - Sebastian Benthall's name is bolded wherever it appears in `authors`.
-  - `venue` is italicised.
-Don't put <strong> or <i> in the data for those; any existing <strong> is
-stripped first so old entries don't end up double-wrapped.
+Write Sebastian Benthall's name as "Benthall, S." and it is bolded here. Site
+files should be linked from the root (/papers/x.pdf), since lists render on more
+than one page.
+
+The year is shown only where it differs from the entry above. Repeats stay in
+the markup, visually hidden, so screen readers still get a year per entry.
 {%- endcomment -%}
-<ul>
+<ul class="refs">
+  {%- assign previous_year = "" -%}
   {%- for ref in include.refs %}
-
-  {%- assign authors = ref.authors | strip | replace: "<strong>", "" | replace: "</strong>", "" -%}
-  {%- comment -%} Checked before bolding, since bolding can leave the string ending in a tag. {%- endcomment -%}
-  {%- assign authors_end = authors | slice: -1 -%}
-  {%- comment -%}
-    Author names are normalised to "Lastname, F." throughout the data file, so a
-    single form needs matching. Write new entries that way and the bolding follows.
-  {%- endcomment -%}
-  {%- assign authors = authors | replace: "Benthall, S.", "<strong>Benthall, S.</strong>" -%}
-
   <li>
-  {%- if ref.year -%}
-  {{ authors }} ({{ ref.year }}).
-  {%- else -%}
-  {%- comment -%} No year to separate them, so avoid doubling an author initial's period. {%- endcomment -%}
-  {{ authors }}{% unless authors_end == "." %}.{% endunless %}
-  {%- endif %} {{ ref.title }}. <em>{{ ref.venue }}</em>.
-    {%- for link in ref.links %}
-    (<a href="{{ link.url }}">{{ link.label }}</a>)
-    {%- endfor %}
+    <span class="ref-year">
+      {%- if ref.year and ref.year == previous_year -%}
+      <span class="visually-hidden">{{ ref.year }}</span>
+      {%- else -%}
+      {{ ref.year }}
+      {%- endif -%}
+    </span>
+    <div>
+      <div class="ref-title">{{ ref.title }}</div>
+      <div class="ref-authors">{{ ref.authors | replace: "Benthall, S.", "<strong>Benthall, S.</strong>" }}</div>
+      <div class="ref-venue"><em>{{ ref.venue }}</em>{% if ref.detail %}, {{ ref.detail }}{% endif %}
+        {%- for link in ref.links %}
+        <a class="chip" href="{{ link.url }}" aria-label="{{ link.label }}: {{ ref.title | strip_html | escape_once }}">{{ link.label }}</a>
+        {%- endfor %}</div>
+    </div>
   </li>
+  {%- assign previous_year = ref.year -%}
   {%- endfor %}
 </ul>

@@ -26,18 +26,23 @@ layout: home
 
 <h2 id="publications"><a href="#publications">&sect;</a>Publications</h2>
 
-<h3>Research Articles</h3>
+<h3>Recent publications and working papers</h3>
 
-{% include reference-list.html refs=site.data.references.publications %}
+{% assign refs = site.data.references %}
+{%- comment -%}
+Everything from recent_since onward. Raise it once a new year has enough papers
+to stand alone. Newest year first; within a year, data file order, preprints
+leading.
+{%- endcomment -%}
+{% assign recent_since = 2026 %}
+{% assign years = refs.preprints | concat: refs.publications | where_exp: "ref", "ref.year >= recent_since" | group_by: "year" | sort: "name" | reverse %}
+{% assign recent = "" | split: "" %}
+{% for y in years %}{% assign recent = recent | concat: y.items %}{% endfor %}
+{% include reference-list.html refs=recent %}
 
-<h3>Popular Writing and Trade Literature</h3>
+<!-- Keeps the id the Dissertation section had, so old deep links still land. -->
+<p id="dissertation"><a href="/publications/">All publications</a></p>
 
-{% include reference-list.html refs=site.data.references.popular %}
-
-<h3>Technical Reports and Pre-prints</h3>
-
-{% include reference-list.html refs=site.data.references.preprints %}
-    
 <h2 id="software"><a href="#software">&sect;</a>Software</h2>
 <ul>
   <li><a href="http://github.com/scikit-agent/scikit-agent">scikit-agent</a>, a system for causal economic world modeling. Like scikit-learn, but for agent-based modeling and computational economics.</li>
@@ -46,10 +51,6 @@ layout: home
   <li><a href="https://github.com/econ-ark">Econ-Ark</a>, for structural economic modeling with heterogeneous agents.</li>
   <li><a href="http://geonode.org/">GeoNode</a>, an open source geospatial data management system. It was part of an <a href="https://opendri.org/wp-content/uploads/2017/03/OpenDRI-and-GeoNode-a-Case-Study-on-Institutional-Investments-in-Open-Source.pdf">innovative strategy</a> to leverage open source development practices for international development. There is still a great team working on it and deploying it as a product.</li>
 </ul>
-
-<h2 id="dissertation"><a href="#dissertation">&sect;</a>Dissertation</h2>
-
-<p>Sebastian Benthall. <em>Context, Causality, and Information Flow: Implications for Privacy Engineering, Security, and Data Economics</em>. Ph.D. dissertation. Advisors: John Chuang and Deirdre Mulligan. University of California, Berkeley. 2018. (<a href="https://escholarship.org/uc/item/5sg7q32q">eScholarship</a>) (<a href="https://www.slideshare.net/SebastianBenthall/context-causality-and-information-flow-implications-for-privacy-engineering-security-and-data-economics">slideshare</a>)</p>
 
 <h2 id="awards"><a href="#awards">&sect;</a>Prior Grants, Awards, and Support</h2>
 <ul>
