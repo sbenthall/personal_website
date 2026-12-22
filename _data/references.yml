@@ -195,6 +195,22 @@ popular:
 #    A brief and unlikely foray into social media ethnography...
 
 preprints:
+  - authors: Benthall, S.
+    year: 2026
+    title: "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility"
+    venue: arXiv preprint arXiv:2612.29395
+    links:
+      - url: https://arxiv.org/abs/2612.29395
+        label: link
+  - authors: Bagdasarian, E., Tsai, L., Abdelnabi, S., Balashankar, A., de Balle Pigem, B., Benthall, S., et al.
+    year: 2026
+    title: "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle"
+    venue: Google Research
+    links:
+      - url: https://research.google/pubs/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/
+        label: link
+      - url: https://storage.googleapis.com/gweb-research2023-media/pubtools/1047874.pdf
+        label: pdf
   - authors: Benthall, S., and Lujan, A.
     year: 2026
     title: The Design and Composition of Structural Causal Decision Processes
@@ -209,7 +225,7 @@ preprints:
     links:
       - url: https://arxiv.org/abs/2510.27628
         label: link
-  - authors: Benthall, S., Skar-Gislinge, N., Lujan, A., David, Z., Carroll, C., Liechty, J.
+  - authors: Benthall, S., Skar-Gislinge, N., Lujan, A., David, Z., Carroll, C., and Liechty, J.
     year: 2024
     title: Households and Market Stability
     venue: SSRN
