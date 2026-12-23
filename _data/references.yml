@@ -3,10 +3,16 @@ publications:
     year: 2026
     title: "Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents"
     venue: Transactions on Machine Learning Research (TMLR)
+    links:
+      - url: https://arxiv.org/abs/2604.20039
+        label: arxiv
   - authors: Benthall, S., and Cummings, R.
     year: 2026
     title: Principled Differential Privacy Parameter Tuning with Causal Games
     venue: Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency (FAccT '26)
+    links:
+      - url: https://dl.acm.org/doi/10.1145/3805689.3806530
+        label: acm
   - authors: Benthall, S., and Sivan-Sevilla, I.
     year: 2026
     title: "Regulatory Contextual Integrity: Adaptively Regulating Privacy as Contextual Integrity"
