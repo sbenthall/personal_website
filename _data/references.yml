@@ -51,7 +51,7 @@ publications:
     detail: Saarbrücken, Germany
     links:
       - url: https://ceur-ws.org/Vol-3420/paper4.pdf
-        label: link
+        label: pdf
   - authors: Benthall, S., Hatna, E., Epstein, J. M., and Strandburg, K. J.
     year: 2022
     title: Privacy and contact tracing efficacy
@@ -59,7 +59,7 @@ publications:
     detail: 19(194)
     links:
       - url: https://royalsocietypublishing.org/doi/full/10.1098/rsif.2022.0369
-        label: link
+        label: journal
   - authors: Benthall, S., and Viljoen, S.
     year: 2021
     title: "Data Market Discipline: From Financial Regulation to Data Governance"
@@ -81,7 +81,7 @@ publications:
     venue: Frontiers in Physics
     links:
       - url: https://www.frontiersin.org/articles/10.3389/fphy.2021.666386/full
-        label: link
+        label: journal
   - authors: Benthall, S., and Goldenfein, J.
     year: 2021
     title: Artificial Intelligence and the Purpose of Social Systems
@@ -96,7 +96,7 @@ publications:
     detail: "pp. 156–161. Ed. Meghann Agarwal, Chris Calloway, Dillon Niederhut, and David Shupe. doi:10.25080/Majora-342d178e-015"
     links:
       - url: http://conference.scipy.org/proceedings/scipy2020/sebastian_benthall.html
-        label: link
+        label: scipy
   - authors: Benthall, S.
     year: 2019
     title: Situated Information Flow Theory
@@ -111,7 +111,7 @@ publications:
     detail: ACM
     links:
       - url: https://dl.acm.org/citation.cfm?id=3287575
-        label: link
+        label: acm
       - url: https://youtu.be/wWs6RucxvPI?t=1173
         label: video
   - authors: Benthall, S., Gürses, S., and Nissenbaum, H.
@@ -121,7 +121,7 @@ publications:
     detail: vol. 2, no. 1, pp. 1–69
     links:
       - url: http://www.nowpublishers.com/article/Details/SEC-016
-        label: link
+        label: journal
       - url: /papers/3300000016-Benthall-Vol2-SEC-0016.pdf
         label: pdf
   - authors: Benthall, S.
@@ -130,7 +130,7 @@ publications:
     venue: IEEE STC 2017 Software Technology Conference
     links:
       - url: http://ieeexplore.ieee.org/document/8234461/
-        label: link
+        label: ieee
   - authors: Benthall, S.
     year: 2016
     title: Philosophy of Computational Social Science
@@ -138,7 +138,7 @@ publications:
     detail: vol. 12, no. 2
     links:
       - url: http://cosmosandhistory.org/index.php/journal/article/view/570
-        label: link
+        label: journal
   - authors: Benthall, S., Pinney, T., Herz, J., and Plummer, K.
     year: 2016
     title: An Ecological Approach to Software Supply Chain Risk Management
@@ -156,7 +156,7 @@ publications:
     detail: CSCW 2016
     links:
       - url: https://cscw2016hcds.files.wordpress.com/2015/10/benthall_hcds2016.pdf
-        label: link
+        label: pdf
   - authors: Benthall, S.
     year: 2015
     title: Testing Generative Models of Online Collaboration with BigBang
@@ -164,7 +164,7 @@ publications:
     detail: Ed. Kathryn Huff and James Bergstra
     links:
       - url: http://conference.scipy.org/proceedings/scipy2015/sebastian_benthall.html
-        label: link
+        label: scipy
   - authors: Benthall, S.
     year: 2015
     title: Designing Networked Publics for Communicative Action
@@ -172,7 +172,7 @@ publications:
     detail: 1.1. Theorizing the Web 2014 [Special Issue]. Ed. Jenny Davis &amp; Nathan Jurgenson
     links:
       - url: https://commons.pacificu.edu/work/63bcdb50-8c4e-4823-b34b-178602ea9ee0?id=63bcdb50-8c4e-4823-b34b-178602ea9ee0
-        label: link
+        label: repository
       - url: https://citeseerx.ist.psu.edu/document?repid=rep1&amp;type=pdf&amp;doi=e710c554faa47c11830e2820cbfe520c1372e287
         label: pdf
   - authors: Benthall, S.
@@ -182,7 +182,7 @@ publications:
     detail: 19(1), pp. 65–79. Review of <em>Expert Political Judgment</em>, by Philip Tetlock
     links:
       - url: https://www.tandfonline.com/doi/abs/10.1080/08913810701499643
-        label: link
+        label: journal
 
 popular:
   - authors: Benthall, S., and Goldenfein, J.
@@ -191,14 +191,14 @@ popular:
     venue: Phenomenal World
     links:
       - url: https://phenomenalworld.org/analysis/essential-infrastructures
-        label: link
+        label: article
   - authors: Benthall, S., and Haynes, B.
     year: 2019
     title: Understanding Race with AI
     venue: Public Books
     links:
       - url: https://www.publicbooks.org/understanding-race-with-ai/
-        label: link
+        label: article
   - authors: Benthall, S.
     year: 2009
     title: An open source web GIS solution-the OpenGeo stack
@@ -221,28 +221,28 @@ preprints:
     venue: arXiv preprint arXiv:2612.29395
     links:
       - url: https://arxiv.org/abs/2612.29395
-        label: link
+        label: arxiv
   - authors: Benthall, S., and Salge, C.
     year: 2026
     title: An Enactive Approach to Artificial Intelligence and Legal Responsibility
     venue: SSRN
     links:
       - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7571720
-        label: link
+        label: ssrn
   - authors: Diamantis, M., and Benthall, S.
     year: 2026
     title: AI Wardens
     venue: SSRN
     links:
       - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7237062
-        label: link
+        label: ssrn
   - authors: Bagdasarian, E., Tsai, L., Abdelnabi, S., Balashankar, A., de Balle Pigem, B., Benthall, S., et al.
     year: 2026
     title: "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle"
     venue: Google Research
     links:
       - url: https://research.google/pubs/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/
-        label: link
+        label: google research
       - url: https://storage.googleapis.com/gweb-research2023-media/pubtools/1047874.pdf
         label: pdf
   - authors: Benthall, S., and Lujan, A.
@@ -251,21 +251,21 @@ preprints:
     venue: arXiv preprint arXiv:2605.02681
     links:
       - url: https://arxiv.org/abs/2605.02681
-        label: link
+        label: arxiv
   - authors: Benthall, S., and Clark, A.
     year: 2025
     title: Validity Is What You Need
     venue: arXiv preprint arXiv:2510.27628
     links:
       - url: https://arxiv.org/abs/2510.27628
-        label: link
+        label: arxiv
   - authors: Benthall, S., Skar-Gislinge, N., Lujan, A., David, Z., Carroll, C., and Liechty, J.
     year: 2024
     title: Households and Market Stability
     venue: SSRN
     links:
       - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4751601
-        label: link
+        label: ssrn
   - authors: Nissenbaum, H., Benthall, S., Datta, A., Tschantz, M. C., and Mardziel, P.
     year: 2018
     title: "Origin Privacy: Protecting Privacy in the Big-Data Era"
@@ -273,14 +273,14 @@ preprints:
     detail: New York University
     links:
       - url: http://www.dtic.mil/dtic/tr/fulltext/u2/1057995.pdf
-        label: link
+        label: pdf
   - authors: Benthall, S.
     year: 2017
     title: "Don't Fear the Reaper: Refuting Bostrom's Superintelligence Argument"
     venue: Preprint, arXiv:1702.08495
     links:
       - url: https://arxiv.org/abs/1702.08495
-        label: link
+        label: arxiv
   - authors: Benthall, S., and Chuang, J.
     year: 2013
     title: Computational Asymmetry in Strategic Bayesian Networks
@@ -288,7 +288,7 @@ preprints:
     detail: Pittsburgh. arXiv:1206.2878 [cs.GT]
     links:
       - url: http://arxiv.org/abs/1206.2878
-        label: arXiv
+        label: arxiv
   - authors: Fanti, G., David, Y. B., Benthall, S., Brewer, E., and Shenker, S.
     year: 2013
     title: "Rangzen: Circumventing Government-Imposed Communication Blackouts"
@@ -296,7 +296,7 @@ preprints:
     detail: EECS Department, University of California, Berkeley, Jul 2013
     links:
       - url: http://www.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-128.html
-        label: link
+        label: eecs
 
 dissertation:
   - authors: Benthall, S.
