@@ -6,14 +6,16 @@ publications:
     links:
       - url: https://arxiv.org/abs/2604.20039
         label: arxiv
-  - authors: Benthall, S., and Cummings, R.
+  - id: dp-parameter-tuning
+    authors: Benthall, S., and Cummings, R.
     year: 2026
     title: Principled Differential Privacy Parameter Tuning with Causal Games
     venue: Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency (FAccT '26)
     links:
       - url: https://dl.acm.org/doi/10.1145/3805689.3806530
         label: acm
-  - authors: Benthall, S., and Sivan-Sevilla, I.
+  - id: regulatory-contextual-integrity
+    authors: Benthall, S., and Sivan-Sevilla, I.
     year: 2026
     title: "Regulatory Contextual Integrity: Adaptively Regulating Privacy as Contextual Integrity"
     venue: IEEE Security &amp; Privacy
@@ -41,7 +43,8 @@ publications:
     links:
       - url: https://dl.acm.org/doi/10.1145/3614407.3643702
         label: acm
-  - authors: Benthall, S., and Shekman, D.
+  - id: designing-fiduciary-ai
+    authors: Benthall, S., and Shekman, D.
     year: 2023
     title: Designing Fiduciary Artificial Intelligence
     venue: Proceedings of the 3rd ACM Conference on Equity and Access in Algorithms, Mechanisms, and Optimization (EAAMO '23)
@@ -120,7 +123,8 @@ publications:
         label: acm
       - url: https://youtu.be/wWs6RucxvPI?t=1173
         label: video
-  - authors: Benthall, S., Gürses, S., and Nissenbaum, H.
+  - id: ci-computer-science
+    authors: Benthall, S., Gürses, S., and Nissenbaum, H.
     year: 2017
     title: Contextual Integrity through the Lens of Computer Science
     venue: Foundations and Trends in Privacy and Security
@@ -221,28 +225,32 @@ popular:
 #    A brief and unlikely foray into social media ethnography...
 
 preprints:
-  - authors: Benthall, S.
+  - id: measurement-is-not-enough
+    authors: Benthall, S.
     year: 2026
     title: "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility"
     venue: arXiv preprint arXiv:2612.29395
     links:
       - url: https://arxiv.org/abs/2612.29395
         label: arxiv
-  - authors: Benthall, S., and Salge, C.
+  - id: enactive-ai-legal-responsibility
+    authors: Benthall, S., and Salge, C.
     year: 2026
     title: An Enactive Approach to Artificial Intelligence and Legal Responsibility
     venue: SSRN
     links:
       - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7571720
         label: ssrn
-  - authors: Diamantis, M., and Benthall, S.
+  - id: ai-wardens
+    authors: Diamantis, M., and Benthall, S.
     year: 2026
     title: AI Wardens
     venue: SSRN
     links:
       - url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7237062
         label: ssrn
-  - authors: Bagdasarian, E., Tsai, L., Abdelnabi, S., Balashankar, A., de Balle Pigem, B., Benthall, S., et al.
+  - id: agentic-privacy-contextual-angle
+    authors: Bagdasarian, E., Tsai, L., Abdelnabi, S., Balashankar, A., de Balle Pigem, B., Benthall, S., et al.
     year: 2026
     title: "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle"
     venue: Google Research
@@ -251,7 +259,8 @@ preprints:
         label: google research
       - url: https://storage.googleapis.com/gweb-research2023-media/pubtools/1047874.pdf
         label: pdf
-  - authors: Benthall, S., and Lujan, A.
+  - id: structural-causal-decision-processes
+    authors: Benthall, S., and Lujan, A.
     year: 2026
     title: The Design and Composition of Structural Causal Decision Processes
     venue: arXiv preprint arXiv:2605.02681

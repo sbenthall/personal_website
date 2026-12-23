@@ -27,11 +27,7 @@ layout: home
 
 <h2 id="projects"><a href="#projects">&sect;</a>Current Projects</h2>
 
-<ul>
-  <li>Building <a href="https://scikit-agent.org">scikit-agent</a>, a library for causal economic world modeling. It combines causal game theory with deep learning econometrics, and applies to AI and regulatory design.</li>
-  <li>Designing fiduciary AI: turning the legal duties of trusted roles into design requirements for AI systems, and finding organizations that can standardize them. Supported by the Future of Life Foundation.</li>
-  <li>Organizing visioning activities to develop new computational foundations for reasoning about <em>sociotechnical ecosystems</em>. Supported by <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2437745&amp;HistoricalAwards=false">NSF #2437745</a>.</li>
-</ul>
+{% include project-list.html %}
 
 <h2 id="publications"><a href="#publications">&sect;</a>Publications</h2>
 

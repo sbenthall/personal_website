@@ -1,0 +1,18 @@
+{%- comment -%}
+Renders the projects in _data/projects.yml that have live: true, one bullet each:
+the description, then the funders. If the description mentions the project by
+name, the name links to the project's first link. Papers and any further links
+are kept in the data but not shown.
+{%- endcomment -%}
+{%- assign live_projects = site.data.projects | where: "live", true -%}
+<ul>
+  {%- for project in live_projects %}
+  {%- assign description = project.description %}
+  {%- if project.links %}
+  {%- capture linked_name %}<a href="{{ project.links[0].url | escape_once }}">{{ project.name }}</a>{% endcapture %}
+  {%- assign description = description | replace_first: project.name, linked_name %}
+  {%- endif %}
+  <li>{{ description }}
+    {%- if project.support %} Supported by {% for funder in project.support %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}{% if funder.url %}<a href="{{ funder.url | escape_once }}">{{ funder.name }}</a>{% else %}{{ funder.name }}{% endif %}{% endfor %}.{% endif %}</li>
+  {%- endfor %}
+</ul>

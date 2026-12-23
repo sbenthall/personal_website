@@ -1,0 +1,59 @@
+# Projects shown on the home page, in this order. Rendered by
+# _includes/project-list.html as one bullet each: description, then funders.
+#
+#   live         true to show the project. With false, or no value, it is left out
+#                of the built site entirely. It is still readable in this file.
+#   name         not shown by itself. If the description contains it, that mention
+#                links to the first entry in links.
+#   description  prose without links; write literal ampersands as &amp;, and quote
+#                it if it contains ": "
+#   support      optional list of funders, each a name and an optional url. Names
+#                follow "Supported by", so include "the" where needed. Quote names
+#                containing " #", which YAML otherwise reads as a comment.
+#   papers       optional list of ids from _data/references.yml. Not shown now.
+#   links        optional list of url/label pairs. Only the first is used now.
+
+- name: Fiduciary AI
+  live: true
+  description: "Designing fiduciary AI: turning the legal duties of trusted roles into design requirements for AI systems, and finding organizations that can standardize them."
+  support:
+    - name: the Future of Life Foundation
+  papers:
+    - measurement-is-not-enough
+    - ai-wardens
+    - designing-fiduciary-ai
+
+- name: Towards Scientific Modeling for Responsible Computing Systems
+  live: true
+  description: Organizing visioning activities to develop new computational foundations for reasoning about <em>sociotechnical ecosystems</em>.
+  support:
+    - name: "NSF #2437745"
+      url: https://www.nsf.gov/awardsearch/showAward?AWD_ID=2437745&HistoricalAwards=false
+
+# Staged: draft description, not yet approved.
+- name: Privacy and contextual integrity
+  live: false
+  description: I study privacy as the appropriate flow of information in context, and connect that theory to differential privacy, regulation, and AI agents.
+  papers:
+    - agentic-privacy-contextual-angle
+    - regulatory-contextual-integrity
+    - dp-parameter-tuning
+    - ci-computer-science
+
+# Staged: not yet funded, and a draft description.
+- name: Law of Digital Minds
+  live: false
+  description: I ask how the law should assign responsibility when AI systems act, drawing on enactive theories of mind and agency.
+  papers:
+    - enactive-ai-legal-responsibility
+
+- name: scikit-agent
+  live: true
+  description: Building scikit-agent, a library for causal economic world modeling. It combines causal game theory with deep learning econometrics, and applies to AI and regulatory design.
+  papers:
+    - structural-causal-decision-processes
+  links:
+    - url: https://scikit-agent.org
+      label: website
+    - url: https://github.com/scikit-agent/scikit-agent
+      label: github
